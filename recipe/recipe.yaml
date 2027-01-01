@@ -1,5 +1,5 @@
 context:
-  version: "0.10.1"
+  version: "0.11.1"
 
 package:
   name: anyplotlib
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/anyplotlib/anyplotlib-${{ version }}.tar.gz
-  sha256: e94ae8779e76d9b3f78722380ae8ba1b600efd5928bd51f039ee98bce4d15c3b
+  sha256: a7aa5a92744d32c4ca73813e16f0e50d74c16c1a3666cc1d22e7a085e8e6910f
 
 build:
   noarch: python
